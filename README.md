@@ -145,7 +145,7 @@ In this sense, Inception proves invaluable as it bridges the gap between theoret
 <section id="thanks">
 
 <p>
-To <a href="https://github.com/Beorlor">Beorlor</a>: who introduced me to the stakes of the subject.
+To Beorlor: who introduced me to the stakes of the subject.
 </p>
 <p>
 To <a href="https://github.com/ThomasRibalta">Thomas Ribalta</a>: who provided guidance on the project's structure.
